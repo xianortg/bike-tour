@@ -23,7 +23,7 @@
         <div class="contenedor encabezado">
 
             <a href="#inicio" class="logo">
-                <img src="./img/logobici.jpg" alt="Bike Tours Argentina">
+                <img src="./img/logobici.png" alt="Bike Tours Argentina">
             </a>
 
             <nav>
@@ -285,6 +285,21 @@
             <p>Viví la aventura en dos ruedas.</p>
 
         </div>
+        <a href="#inicio" class="volver-inicio" title="Volver al inicio">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                width="22" height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+
+                <path d="M12 19V5"></path>
+                <path d="M5 12l7-7 7 7"></path>
+
+            </svg>
+        </a>
 
     </footer>
 
@@ -347,7 +362,13 @@
                     "https://wa.me/" + telefono +
                     "?text=" + encodeURIComponent(texto);
 
-                window.open(enlace, "_blank");
+                const ventana = window.open(enlace, "_blank");
+
+                if (ventana) {
+                    alert("Tu consulta está preparada en WhatsApp. ¡Gracias por contactarnos!");
+                } else {
+                    alert("No se pudo abrir WhatsApp. Revisá si tu navegador bloqueó la ventana.");
+                }
 
             }
 

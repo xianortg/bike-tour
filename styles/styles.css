@@ -43,8 +43,9 @@ header {
 }
 
 .logo img {
-    width: 135px;
-    height: auto;
+    width: 170px;
+    height: 65px;
+    object-fit: contain;
     display: block;
 }
 
@@ -112,7 +113,7 @@ nav a:hover {
             rgba(34, 36, 66, 0.9),
             rgba(34, 36, 66, 0.2)
         ),
-        url("../img/portada.jpg");
+        url("../img/portada.png");
 
     background-size: cover;
     background-position: center;
@@ -432,4 +433,41 @@ footer p {
         width: 100%;
     }
 
+}
+/* BOTON FLOTANTE VOLVER AL INICIO */
+
+.volver-inicio {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #A5C414;
+    color: #222442;
+
+    border-radius: 50%;
+    text-decoration: none;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.20);
+
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.volver-inicio:hover {
+    background-color: #8FAE0D;
+    transform: translateY(-4px);
+}
+
+.volver-inicio svg {
+    display: block;
 }
