@@ -320,12 +320,17 @@ footer p {
 }
 
 
+
 /* TABLETS */
 
 @media (max-width: 850px) {
 
     .encabezado {
         flex-direction: column;
+    }
+
+    nav {
+        width: 100%;
     }
 
     nav ul {
@@ -338,7 +343,13 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .encabezado > .boton {
+        margin-top: 5px;
+    }
+
 }
+
+
 
 
 /* CELULARES */
@@ -348,6 +359,35 @@ footer p {
     .bicicletas,
     .visitas-contenido {
         grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 15px 0;
+    }
+
+    .encabezado {
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .portada {
+        min-height: 380px;
+    }
+
+    .portada-contenido {
+        padding: 50px 0;
     }
 
     .portada h1 {
@@ -360,16 +400,36 @@ footer p {
 
     .portada-botones {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
+    }
+
+    .portada-botones .boton {
+        text-align: center;
+        width: 100%;
+    }
+
+    .seccion {
+        padding: 55px 0;
     }
 
     .seccion h2 {
         font-size: 28px;
     }
 
-    nav ul {
-        gap: 12px;
-        font-size: 14px;
+    .tarjeta-bicicleta img {
+        height: 180px;
+    }
+
+    .visita-card img {
+        height: 200px;
+    }
+
+    .formulario-contacto {
+        padding: 18px;
+    }
+
+    .formulario-contacto button {
+        width: 100%;
     }
 
 }
