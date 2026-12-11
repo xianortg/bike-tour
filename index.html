@@ -210,9 +210,10 @@
 
             </div>
 
-            <a href="#contacto" class="boton boton-visitas">
+            <button type="button" class="boton boton-visitas"
+                onclick="consultarVisitas()">
                 Consultar por visitas guiadas
-            </a>
+            </button>
 
         </div>
 
@@ -291,6 +292,7 @@
     <!-- FUNCIONES JAVASCRIPT -->
     <script>
 
+        
         // Seleccionar una bicicleta y completar el mensaje
 
         function seleccionarBicicleta(modelo) {
@@ -307,15 +309,48 @@
         }
 
 
-        // Comportamiento provisional del formulario
+            // Preparar consulta sobre visitas guiadas
 
-        function enviarConsulta(event) {
+            function consultarVisitas() {
 
-            event.preventDefault();
+                const mensaje = document.getElementById("mensaje");
 
-            alert("El formulario está preparado, pero todavía falta conectar el servicio de envío de consultas.");
+                mensaje.value =
+                    "Hola, estoy interesado/a en recibir información sobre las visitas guiadas.";
 
-        }
+                document.getElementById("contacto").scrollIntoView({
+                    behavior: "smooth"
+                });
+
+            }
+
+
+            // Enviar consulta por WhatsApp
+
+            function enviarConsulta(event) {
+
+                event.preventDefault();
+
+                const nombre = document.getElementById("nombre").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const mensaje = document.getElementById("mensaje").value.trim();
+
+                // Reemplazar por el número real del cliente
+                const telefono = "5492944238254";
+
+                const texto =
+                    "Hola, soy " + nombre +
+                    ". Mi correo electrónico es " + email +
+                    ". " + mensaje;
+
+                const enlace =
+                    "https://wa.me/" + telefono +
+                    "?text=" + encodeURIComponent(texto);
+
+                window.open(enlace, "_blank");
+
+            }
+
 
     </script>
 
