@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bike Tours Argentina</title>
+
+    <link rel="stylesheet" href="./styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="contenedor encabezado">
+
+            <a href="#inicio" class="logo">
+                <img src="./img/logobici.jpg" alt="Logo Bike Tours Argentina">
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#alquiler">Alquiler</a></li>
+                    <li><a href="#visitas">Visitas guiadas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contacto" class="boton">Reservar</a>
+
+        </div>
+    </header>
+
+
+    <!-- INICIO -->
+    <section id="inicio" class="portada">
+
+        <div class="contenedor portada-contenido">
+
+            <h1>
+                Viví la aventura
+                <br>
+                <span>en dos ruedas</span>
+            </h1>
+
+            <p>
+                Descubrí nuevas experiencias sobre dos ruedas.
+                Conocé nuestros servicios de alquiler y visitas guiadas.
+            </p>
+
+            <div class="portada-botones">
+
+                <a href="#alquiler" class="boton">
+                    Alquilar bicicletas
+                </a>
+
+                <a href="#visitas" class="boton boton-secundario">
+                    Visitas guiadas
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ALQUILER DE BICICLETAS -->
+    <section id="alquiler" class="seccion">
+
+        <div class="contenedor">
+
+            <h2>Alquiler de bicicletas</h2>
+
+            <p class="descripcion">
+                Conocé nuestras opciones y elegí la bicicleta
+                ideal para tu próxima aventura.
+            </p>
+
+            <div class="bicicletas">
+
+                <!-- MOUNTAIN BIKE -->
+                <div class="tarjeta-bicicleta">
+
+                    <img src="img/mountain.jpg" alt="Mountain Bike">
+
+                    <h3>Mountain Bike</h3>
+
+                    <p>
+                        Ideal para recorrer caminos de montaña
+                        y disfrutar de la aventura.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="boton"
+                        onclick="seleccionarBicicleta('Mountain Bike')">
+
+                        Alquilar esta bicicleta
+
+                    </button>
+
+                </div>
+
+
+                <!-- BICICLETA URBANA -->
+                <div class="tarjeta-bicicleta">
+
+                    <img src="img/urbana.jpg" alt="Bicicleta Urbana">
+
+                    <h3>Bicicleta Urbana</h3>
+
+                    <p>
+                        Una opción cómoda para recorrer
+                        la ciudad y sus alrededores.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="boton"
+                        onclick="seleccionarBicicleta('Bicicleta Urbana')">
+
+                        Alquilar esta bicicleta
+
+                    </button>
+
+                </div>
+
+
+                <!-- BICICLETA ELECTRICA -->
+                <div class="tarjeta-bicicleta">
+
+                    <img src="img/electrica.png" alt="Bicicleta Eléctrica">
+
+                    <h3>Bicicleta Eléctrica</h3>
+
+                    <p>
+                        Disfrutá del recorrido con
+                        asistencia eléctrica.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="boton"
+                        onclick="seleccionarBicicleta('Bicicleta Eléctrica')">
+
+                        Alquilar esta bicicleta
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISITAS GUIADAS -->
+    <section id="visitas" class="seccion seccion-alternativa">
+
+        <div class="contenedor visitas-contenido">
+
+            <div class="visitas-imagen">
+                <img src="./img/visitas.png" alt="Grupo realizando una visita guiada en bicicleta">
+            </div>
+
+            <div class="visitas-texto">
+
+                <h2>Visitas guiadas</h2>
+
+                <p class="descripcion">
+                    Descubrí nuevos lugares y disfrutá de recorridos
+                    en bicicleta por los paisajes de Argentina.
+                </p>
+
+                <ul>
+                    <li>Recorridos guiados</li>
+                    <li>Distintas duraciones</li>
+                    <li>Opciones para diferentes niveles</li>
+                </ul>
+
+                <a href="#contacto" class="boton">
+                    Consultar por visitas
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion">
+
+        <div class="contenedor">
+
+            <h2>Contacto</h2>
+
+            <p class="descripcion">
+                ¿Tenés alguna consulta? ¡Escribinos!
+            </p>
+
+            <div class="formulario-contacto">
+
+                <form onsubmit="enviarConsulta(event)">
+
+                    <label for="nombre">Nombre:</label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        placeholder="Tu nombre"
+                        required>
+
+
+                    <label for="email">Correo electrónico:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Tu correo electrónico"
+                        required>
+
+
+                    <label for="mensaje">Mensaje:</label>
+
+                    <textarea
+                        id="mensaje"
+                        rows="5"
+                        placeholder="Escribí tu consulta"
+                        required></textarea>
+
+
+                    <button type="submit" class="boton">
+                        Enviar consulta
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <div class="contenedor">
+
+            <p><strong>Bike Tours Argentina</strong></p>
+
+            <p>Viví la aventura en dos ruedas.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- FUNCIONES JAVASCRIPT -->
+    <script>
+
+        function seleccionarBicicleta(modelo) {
+
+            const mensaje = document.getElementById("mensaje");
+
+            mensaje.value =
+                "Hola, estoy interesado/a en alquilar una " + modelo + ".";
+
+            document.getElementById("contacto").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function enviarConsulta(event) {
+
+            event.preventDefault();
+
+            alert("El formulario está preparado, pero todavía falta conectar el servicio de envío de consultas.");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
