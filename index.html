@@ -23,7 +23,7 @@
         <div class="contenedor encabezado">
 
             <a href="#inicio" class="logo">
-                <img src="./img/logobici.jpg" alt="Logo Bike Tours Argentina">
+                <img src="./img/logobici.jpg" alt="Bike Tours Argentina">
             </a>
 
             <nav>
@@ -82,8 +82,8 @@
             <h2>Alquiler de bicicletas</h2>
 
             <p class="descripcion">
-                Conocé nuestras opciones y elegí la bicicleta
-                ideal para tu próxima aventura.
+                Elegí la bicicleta que mejor se adapte a tu próxima aventura.
+                Tenemos distintas opciones para disfrutar cada recorrido.
             </p>
 
             <div class="bicicletas">
@@ -91,18 +91,17 @@
                 <!-- MOUNTAIN BIKE -->
                 <div class="tarjeta-bicicleta">
 
-                    <img src="img/mountain.jpg" alt="Mountain Bike">
+                    <img src="./img/mountain.jpg"
+                         alt="Mountain Bike">
 
                     <h3>Mountain Bike</h3>
 
                     <p>
-                        Ideal para recorrer caminos de montaña
-                        y disfrutar de la aventura.
+                        Ideal para recorrer caminos, senderos
+                        y terrenos variados.
                     </p>
 
-                    <button
-                        type="button"
-                        class="boton"
+                    <button type="button" class="boton"
                         onclick="seleccionarBicicleta('Mountain Bike')">
 
                         Alquilar esta bicicleta
@@ -115,19 +114,18 @@
                 <!-- BICICLETA URBANA -->
                 <div class="tarjeta-bicicleta">
 
-                    <img src="img/urbana.jpg" alt="Bicicleta Urbana">
+                    <img src="./img/urbana.jpg"
+                         alt="Bicicleta urbana">
 
-                    <h3>Bicicleta Urbana</h3>
+                    <h3>Bicicleta urbana</h3>
 
                     <p>
-                        Una opción cómoda para recorrer
-                        la ciudad y sus alrededores.
+                        Una opción cómoda y práctica para pasear
+                        y recorrer distintos lugares.
                     </p>
 
-                    <button
-                        type="button"
-                        class="boton"
-                        onclick="seleccionarBicicleta('Bicicleta Urbana')">
+                    <button type="button" class="boton"
+                        onclick="seleccionarBicicleta('Bicicleta urbana')">
 
                         Alquilar esta bicicleta
 
@@ -139,19 +137,18 @@
                 <!-- BICICLETA ELECTRICA -->
                 <div class="tarjeta-bicicleta">
 
-                    <img src="img/electrica.png" alt="Bicicleta Eléctrica">
+                    <img src="./img/electrica.png"
+                         alt="Bicicleta eléctrica">
 
-                    <h3>Bicicleta Eléctrica</h3>
+                    <h3>Bicicleta eléctrica</h3>
 
                     <p>
-                        Disfrutá del recorrido con
-                        asistencia eléctrica.
+                        Una alternativa con asistencia eléctrica
+                        para disfrutar recorridos con mayor comodidad.
                     </p>
 
-                    <button
-                        type="button"
-                        class="boton"
-                        onclick="seleccionarBicicleta('Bicicleta Eléctrica')">
+                    <button type="button" class="boton"
+                        onclick="seleccionarBicicleta('Bicicleta eléctrica')">
 
                         Alquilar esta bicicleta
 
@@ -169,32 +166,53 @@
     <!-- VISITAS GUIADAS -->
     <section id="visitas" class="seccion seccion-alternativa">
 
-        <div class="contenedor visitas-contenido">
+        <div class="contenedor">
 
-            <div class="visitas-imagen">
-                <img src="./img/visitas.png" alt="Grupo realizando una visita guiada en bicicleta">
+            <h2>Visitas guiadas</h2>
+
+            <p class="descripcion">
+                Conocé nuevos paisajes y disfrutá de la experiencia
+                de recorrer distintos lugares en bicicleta.
+            </p>
+
+            <div class="visitas-contenido">
+
+                <!-- PRIMER RECORRIDO -->
+                <div class="visita-card">
+
+                    <img src="./img/visitas.png"
+                         alt="Recorrido en bicicleta por la naturaleza">
+
+                    <h3>Recorridos por la naturaleza</h3>
+
+                    <p>
+                        Disfrutá de caminos rodeados de paisajes
+                        naturales y descubrí nuevos lugares.
+                    </p>
+
+                </div>
+
+
+                <!-- SEGUNDO RECORRIDO -->
+                <div class="visita-card">
+
+                    <img src="./img/aventura.png"
+                         alt="Grupo de ciclistas en un recorrido">
+
+                    <h3>Experiencias de aventura</h3>
+
+                    <p>
+                        Viví una experiencia diferente recorriendo
+                        distintos caminos sobre dos ruedas.
+                    </p>
+
+                </div>
+
             </div>
 
-            <div class="visitas-texto">
-
-                <h2>Visitas guiadas</h2>
-
-                <p class="descripcion">
-                    Descubrí nuevos lugares y disfrutá de recorridos
-                    en bicicleta por los paisajes de Argentina.
-                </p>
-
-                <ul>
-                    <li>Recorridos guiados</li>
-                    <li>Distintas duraciones</li>
-                    <li>Opciones para diferentes niveles</li>
-                </ul>
-
-                <a href="#contacto" class="boton">
-                    Consultar por visitas
-                </a>
-
-            </div>
+            <a href="#contacto" class="boton boton-visitas">
+                Consultar por visitas guiadas
+            </a>
 
         </div>
 
@@ -273,6 +291,8 @@
     <!-- FUNCIONES JAVASCRIPT -->
     <script>
 
+        // Seleccionar una bicicleta y completar el mensaje
+
         function seleccionarBicicleta(modelo) {
 
             const mensaje = document.getElementById("mensaje");
@@ -286,6 +306,8 @@
 
         }
 
+
+        // Comportamiento provisional del formulario
 
         function enviarConsulta(event) {
 

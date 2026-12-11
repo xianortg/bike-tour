@@ -141,6 +141,7 @@ nav a:hover {
     max-width: 480px;
     font-size: 18px;
     margin-bottom: 25px;
+    line-height: 1.6;
 }
 
 .portada-botones {
@@ -222,41 +223,44 @@ nav a:hover {
 
 .visitas-contenido {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 45px;
-    text-align: left;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
 }
 
-.visitas-imagen img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
+.visita-card {
+    background-color: #FFFFFF;
     border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
 }
 
-.visitas-texto h2 {
+.visita-card:hover {
+    transform: translateY(-5px);
+}
+
+.visita-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
     margin-bottom: 15px;
 }
 
-.visitas-texto .descripcion {
-    margin: 0 0 20px;
+.visita-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
 }
 
-.visitas-texto ul {
-    list-style: none;
-    margin-bottom: 25px;
+.visita-card p {
+    line-height: 1.6;
+    font-size: 14px;
 }
 
-.visitas-texto li {
-    margin-bottom: 12px;
-}
-
-.visitas-texto li::before {
-    content: "✓";
-    color: #A5C414;
-    font-weight: bold;
-    margin-right: 10px;
+.boton-visitas {
+    margin-top: 30px;
 }
 
 
@@ -302,7 +306,7 @@ nav a:hover {
 }
 
 
-/* PIE DE PÁGINA */
+/* PIE DE PAGINA */
 
 footer {
     background-color: #222442;
@@ -316,7 +320,7 @@ footer p {
 }
 
 
-/* ADAPTACIÓN A CELULARES Y TABLETS */
+/* TABLETS */
 
 @media (max-width: 850px) {
 
@@ -334,15 +338,15 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .visitas-contenido {
-        grid-template-columns: 1fr;
-    }
-
 }
+
+
+/* CELULARES */
 
 @media (max-width: 550px) {
 
-    .bicicletas {
+    .bicicletas,
+    .visitas-contenido {
         grid-template-columns: 1fr;
     }
 
